@@ -1,0 +1,95 @@
+/* DEVELOPER: Riya Menon, IS117 007, Fall 2025 */
+
+body {
+    background-color: #fff1e6;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #444;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    background-color: #f3e8ff; /* pastel lavender */
+  }
+  
+  .navbar .nav-link,
+  .navbar-brand {
+    color: #ecacac;
+    font-size: 18px;
+  }
+  
+  .navbar .nav-link.active {
+    background-color: #bde0fe;
+    border-radius: 6px;
+    padding: 4px 8px;
+  }
+  
+  /* HERO (Home only) */
+  .hero {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #ffd6ff, #bde0fe, #caffbf);
+  }
+  
+  .hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+  
+  .hero p {
+    font-size: 20px;
+  }
+  
+  /* PAGE SPACING */
+  .container {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+  
+  /* IMAGES */
+  .page-image {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+  }
+  
+  /* CARDS */
+  .card {
+    border: 2px solid #d7bde2;
+    border-radius: 12px;
+  }
+  
+  .card-img-top {
+    border-radius: 12px 12px 0 0;
+  }
+  
+  /* BUTTONS */
+  .btn-primary {
+    background-color: #ffc8dd;
+    border: none;
+    color: #444;
+    border-radius: 8px;
+  }
+  
+  .btn-primary:hover {
+    background-color: #ffb3c6;
+  }
+  
+  /* FORM INPUTS */
+  form input, form textarea {
+    border: 2px solid #d7bde2;
+    border-radius: 8px;
+    padding: 8px;
+  }
+  
+  /* FOOTER */
+  footer {
+    background-color: #f3e8ff;
+    color: #444;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+  }
+  
+  
